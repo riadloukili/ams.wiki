@@ -37,6 +37,8 @@ And login with no issue.
 
 ![Monitor UI](https://i.imgur.com/dLTp1rS.png)
 
+***P.S.** As you can see the SSL is automatically set up thanks to Traefik.*
+
 # What's next?
 
 Check how to configure the server here.
