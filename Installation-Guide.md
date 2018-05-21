@@ -29,7 +29,13 @@ And answer all the input. It should be something similar to this:
 
 ![Shell output of the installation commands](https://i.imgur.com/YMyucCz.png)
 
-At this point everything should be installed and in place.
+At this point everything should be installed and in place, and you should be able to access your monitor domain.
+
+![Monitor login](https://i.imgur.com/lSSmhOg.png)
+
+And login with no issue.
+
+![Monitor UI](https://i.imgur.com/dLTp1rS.png)
 
 # What's next?
 
