@@ -16,4 +16,4 @@ If you're someone with basic Bash knowledge -just like I am- you can just look a
 
 # How do I get started ?
 
-Just follow the quick tutorial [here](https://github.com/riadloukili/ams/wiki/Installation-Guide) 😄 
+Just follow the quick tutorial [here](https://github.com/riadloukili/ams/wiki/1.-Installation-Guide) 😄 
