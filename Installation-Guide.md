@@ -41,4 +41,4 @@ And login with no issue.
 
 # What's next?
 
-Check how to configure the server here.
+Check how to configure the server [here](https://github.com/riadloukili/ams/wiki/Configuration-Guide).
